@@ -8,7 +8,22 @@ Open With looks for `.app` files in your local applications directory. The brows
 ## Linux (and others)
 Open With looks for `google-chrome.desktop`, `chromium-browser.desktop`, `firefox.desktop`, `opera.desktop`, and `seamonkey.desktop` in these locations: `~/.local/share/applications`, `/usr/local/share/applications/`, and `/usr/share/applications/`.
 
-# How to override automatic settings using `about:config`
+# Adding browsers
+This is quite straight-forward. Click the `Add` button in the Open With options. On Windows, you're looking for a `.exe` or a `.bat`. On OS X it's a `.app`. On Linux, you want a `.desktop` or an executable.
+
+You can duplicate an existing browser entry by clicking on it, and then clicking `Duplicate`.
+
+## Tips
+### Chromium/Google Chrome
+There are [a lot of command-line arguments](http://peter.sh/experiments/chromium-command-line-switches/) for Chromium/Chrome. You might want to add `--incognito` or, if you want to debug Chrome using the Firefox developer tools, add `--remote-debugging-port=9222`.
+
+### Firefox
+It's a little complicated to run more than one Firefox at once. You'll need separate profiles, and you'll want to add `-P {other profile name}` or `--profile {location}`, as well as `--no-remote` to the arguments.
+
+### Internet Explorer
+I often get asked how to make Explorer open links in a new tab instead of a new window. I don't know. IE seems to do as it pleases.
+
+# Customizing browser entries using `about:config`
 (You can change almost all of these using the Open With options tab. Do that instead.)
 Firstly, some context. Each browser entry has a "key name" used for settings in `about:config`. For auto-detected browsers, the key name is `auto.` followed by the name of the file detected (`firefox.exe` in Windows, `firefox` in OS X, `firefox.desktop` in Linux). Edge is a special flower and has the key name `auto.msedge`. Manually added entries have a 8-character generated key name prefixed by `manual.`, for example `manual.zvsOKR6Y`. You'll see the manual entries in `about:config` already. Some manual entries might not have a generated key name if you had an older version of Open With.
 
