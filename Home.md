@@ -14,6 +14,9 @@ This is quite straight-forward. Click the `Add` button in the Open With options.
 You can duplicate an existing browser entry by clicking on it, and then clicking `Duplicate`.
 
 ## Tips
+### Passing the URL in a particular place
+If you add `%s` to the arguments for a browser, it will be replaced by the URL you're opening.
+
 ### Chromium/Google Chrome
 There are [a lot of command-line arguments](http://peter.sh/experiments/chromium-command-line-switches/) for Chromium/Chrome. You might want to add `--incognito` or, if you want to debug Chrome using the Firefox developer tools, add `--remote-debugging-port=9222`.
 
