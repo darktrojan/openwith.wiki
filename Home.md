@@ -18,7 +18,7 @@ You can duplicate an existing browser entry by clicking on it, and then clicking
 There are [a lot of command-line arguments](http://peter.sh/experiments/chromium-command-line-switches/) for Chromium/Chrome. You might want to add `--incognito` or, if you want to debug Chrome using the Firefox developer tools, add `--remote-debugging-port=9222`.
 
 ### Firefox
-It's a little complicated to run more than one Firefox at once. You'll need separate profiles, and you'll want to add `-P {other profile name}` or `--profile {location}`, as well as `--no-remote` to the arguments.
+It's a little complicated to run more than one Firefox at once. You'll need separate profiles, and you'll want to add `-P {other profile name}` or `--profile {location}`, as well as `--no-remote` to the arguments. Even then all your problems aren't solved, but it is a start. Hopefully this situation will improve.
 
 ### Internet Explorer
 I often get asked how to make Explorer open links in a new tab instead of a new window. I don't know. IE seems to do as it pleases.
@@ -33,3 +33,6 @@ To set extra properties on a browser entry, add pref entries named `extensions.o
 * `name` (string) Name to display for the entry.
 * `hidden` (boolean, for automatic entries only) Whether this entry is hidden, obviously.
 * `usefilepath` (boolean, for manual entries only) If the URL to be opened is a `file://` URL, pass the path to the file instead of a URL. Only really useful if you're trying to do something quite unusual.
+
+# Other hints
+If you hold `Ctrl` while you click on a browser's icon, Open With will _not_ pass the current page's URL to the new browser, and your home page in that browser will open. Obviously this doesn't work when using a keyboard shortcut.
