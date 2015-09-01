@@ -17,6 +17,8 @@ You can duplicate an existing browser entry by clicking on it, and then clicking
 ### Passing the URL in a particular place
 If you add `%s` to the arguments for a browser, it will be replaced by the URL you're opening.
 
+_Windows note:_ If you're messing about with `cmd.exe`, you're gonna have a bad time if the URL you're opening has an ampersand (`&`) in it. This is because of some idiotic decision probably made in the '80s when DOS was being written. You can try to hack around it by adding a space and some quotes: `"%s "`.
+
 ### Chromium/Google Chrome
 There are [a lot of command-line arguments](http://peter.sh/experiments/chromium-command-line-switches/) for Chromium/Chrome. You might want to add `--incognito` or, if you want to debug Chrome using the Firefox developer tools, add `--remote-debugging-port=9222`.
 
