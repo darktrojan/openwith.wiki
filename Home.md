@@ -31,6 +31,8 @@ I often get asked how to make Explorer open links in a new tab instead of a new 
 ### Quotes
 Generally, when you add quotes in a parameter, they're not there to be passed to the program. They're there to tell Open With (or Bash, or Windows command prompt) how to parse what you've entered. To see how Open With will split up a string, open the Browser Console and type something like this: `OpenWithCore.splitArgs('foo bar "quoted string"')`, which would display: `Array [ "foo", "bar", "quoted string" ]`
 
+If you *need* a quote to be passed to a program (because programs are stupid), you can escape it, like this: `\"`. (From v6.3 onwards.)
+
 # Customizing browser entries using `about:config`
 (You can change almost all of these using the Open With options tab. Do that instead.)
 Firstly, some context. Each browser entry has a "key name" used for settings in `about:config`. For auto-detected browsers, the key name is `auto.` followed by the name of the file detected (`firefox.exe` in Windows, `firefox` in OS X, `firefox.desktop` in Linux). Edge is a special flower and has the key name `auto.msedge`. Manually added entries have a 8-character generated key name prefixed by `manual.`, for example `manual.zvsOKR6Y`. You'll see the manual entries in `about:config` already. Some manual entries might not have a generated key name if you had an older version of Open With.
