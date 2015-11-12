@@ -44,5 +44,10 @@ To set extra properties on a browser entry, add pref entries named `extensions.o
 * `hidden` (boolean, for automatic entries only) Whether this entry is hidden, obviously.
 * `usefilepath` (boolean, for manual entries only) If the URL to be opened is a `file://` URL, pass the path to the file instead of a URL. Only really useful if you're trying to do something quite unusual.
 
+## `openwith:` URLs
+This is a new feature in v6.3. A future version will have some UI to make it more useful.
+
+The `openwith:` URL scheme is registered with the browser. This means you can save URLs that open in other browsers. They have the form `openwith:browser.identifier:https://foo.com/`, where `browser.identifier` is the identifier used to set prefs, e.g. `auto.chromium` or `manual.2wLQck1O`.
+
 # Other hints
 If you hold `Ctrl` while you click on a browser's icon, Open With will _not_ pass the current page's URL to the new browser, and your home page in that browser will open. Obviously this doesn't work when using a keyboard shortcut.
