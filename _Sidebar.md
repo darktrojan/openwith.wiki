@@ -8,4 +8,6 @@
 
 **[Customizing browser entries using `about:config`](#customizing-browser-entries-using-aboutconfig)**
 
+**[`openwith:` URLs](#openwith-urls)**
+
 **[Other hints](#other-hints)**
