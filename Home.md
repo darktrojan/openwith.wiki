@@ -25,6 +25,8 @@ There are [a lot of command-line arguments](http://peter.sh/experiments/chromium
 ### Firefox
 It's a little complicated to run more than one Firefox at once. You'll need separate profiles, and you'll want to add `-P {other profile name}` or `--profile {location}`, as well as `--no-remote` to the arguments. Even then all your problems aren't solved, but it is a start. Hopefully this situation will improve.
 
+**New in Open With 6.6** If you have Open With 6.6 installed in multiple running profiles, they will now talk to each other instead of trying to start a new operating system process, so you should no longer see the "Firefox is already running" message. (For those of you interested in how this stuff works, it uses a Unix domain socket where available, and a TCP socket elsewhere.)
+
 ### Internet Explorer
 I often get asked how to make Explorer open links in a new tab instead of a new window. I don't know. IE seems to do as it pleases.
 
