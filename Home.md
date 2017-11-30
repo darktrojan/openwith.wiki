@@ -1,3 +1,5 @@
+**_Be warned: parts of this documentation are out of date, since I was forced to remake Open With from scratch._**
+
 # How automatic browser detection works
 ## Windows
 Open With looks for entries in the Windows registry, under the key `HKEY_KEY_LOCAL_MACHINE\Software\Clients\StartMenuInternet`. It also looks for the presence of Microsoft Edge (Windows 10) in `C:\Windows\SystemApps\Microsoft.MicrosoftEdge_8wekyb3d8bbwe` (or if `C:\Windows` isn't your Windows directory, the corresponding place in your Windows directory).
