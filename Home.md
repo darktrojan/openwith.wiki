@@ -37,7 +37,7 @@ Generally, when you add quotes in a parameter, they're not there to be passed to
 
 If you *need* a quote to be passed to a program (because programs are stupid), you can escape it, like this: `\"`. (From v6.3 onwards.)
 
-# Customizing browser entries using `about:config`
+# ~~Customizing browser entries using `about:config`~~
 (You can change almost all of these using the Open With options tab. Do that instead.)
 Firstly, some context. Each browser entry has a "key name" used for settings in `about:config`. For auto-detected browsers, the key name is `auto.` followed by the name of the file detected (`firefox.exe` in Windows, `firefox` in OS X, `firefox.desktop` in Linux). Edge is a special flower and has the key name `auto.msedge`. Manually added entries have a 8-character generated key name prefixed by `manual.`, for example `manual.zvsOKR6Y`. You'll see the manual entries in `about:config` already. Some manual entries might not have a generated key name if you had an older version of Open With.
 
@@ -48,7 +48,7 @@ To set extra properties on a browser entry, add pref entries named `extensions.o
 * `hidden` (boolean, for automatic entries only) Whether this entry is hidden, obviously.
 * `usefilepath` (boolean, for manual entries only) If the URL to be opened is a `file://` URL, pass the path to the file instead of a URL. Only really useful if you're trying to do something quite unusual.
 
-# `openwith:` URLs
+# ~~`openwith:` URLs~~
 This is a new feature in v6.3. A future version will have some UI to make it more useful.
 
 The `openwith:` URL scheme is registered with the browser. This means you can save URLs that open in other browsers. They have the form `openwith:browser.identifier:https://foo.com/`, where `browser.identifier` is the identifier used to set prefs, e.g. `auto.chromium` or `manual.2wLQck1O`.
